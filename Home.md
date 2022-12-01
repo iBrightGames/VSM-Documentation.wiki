@@ -10,3 +10,6 @@ VSM is a Work In Progress project that will get updates over time. New nodes and
 
 ### License
 You can customize this tool as much as you need if you bought it already, but you can't share or redistribute this for any purpose. Distributing rights for this tool is belong to iBright Games.
+
+### Store Links:
+* Upcoming...
