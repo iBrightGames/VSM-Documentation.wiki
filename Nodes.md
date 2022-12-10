@@ -3,6 +3,9 @@
 1. Create a new C# script that inherits from StateNodeData.cs.
 2. Create a new C# script in Editor folder that inherits from StateNode.cs.
 
+_Note: You can create add your custom type to NodeTypes by customizing NodeType.cs code. It's default location is:,<br/>_
+`./DialogueSystem/Runtime/NodeUtilities/NodeType.cs`
+
 _Check base scripts for override functions._
 
 ### How to Edit Nodes
