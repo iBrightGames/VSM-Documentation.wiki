@@ -12,9 +12,10 @@ _Check base scripts for override functions._
 
 1. Find related node's C# script.
 2. If you want to edit the view of the node, you should go for Editor folder and [nodeName].cs
-3. If you want to edit the data of the node, you should go for [nodeeName]Data.cs
+3. If you want to edit the data of the node, you should go for [nodeName]Data.cs
 4. You can edit these C# scripts as you wish.
 
+_Note: All node datas should have exact naming, [nodeName] following with 'Data'.__
 
 ### How to Implement Nodes on Logics
 To use newly created nodes, you should implement them into related logics.<br/>
